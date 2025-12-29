@@ -283,6 +283,10 @@
             // Игнорируем клик по кнопке звука, чтобы не переключать слайды
             if(e.target.closest('.audio-control')) return;
 
+            // --- ДОБАВЛЕНА ВИБРАЦИЯ ---
+            if (navigator.vibrate) navigator.vibrate(40);
+            // --------------------------
+
             // Audio init on first click
             if (!audioStarted) {
                 audio.volume = 0.5;
